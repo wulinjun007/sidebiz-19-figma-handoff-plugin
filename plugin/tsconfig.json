@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "es2017",
+    "lib": [
+      "es2017"
+    ],
+    "strict": true,
+    "typeRoots": [
+      "../trials/node_modules/@figma",
+      "../trials/node_modules/@types"
+    ],
+    "types": [
+      "plugin-typings"
+    ],
+    "outDir": ".",
+    "noEmitOnError": true,
+    "removeComments": false
+  },
+  "files": [
+    "code.ts"
+  ]
+}

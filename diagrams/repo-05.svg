@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="figma/code-connect 在插件流程中的位置" font-family="PingFang SC,Noto Sans SC,Noto Sans CJK SC,Microsoft YaHei,sans-serif">
+<defs><pattern id="d1" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#fff"/><rect width="1" height="1" fill="#111"/></pattern><pattern id="d2" width="2" height="2" patternUnits="userSpaceOnUse"><rect width="2" height="2" fill="#fff"/><rect width="1" height="1" fill="#111"/></pattern><pattern id="d3" width="2" height="2" patternUnits="userSpaceOnUse"><rect width="2" height="2" fill="#111"/><rect width="1" height="1" fill="#fff"/></pattern><pattern id="st" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#fff"/><rect width="4" height="1" fill="#111"/></pattern></defs>
+<rect width="720" height="300" fill="#fff" stroke="#111" stroke-width="2"/>
+<rect x="0" y="0" width="720" height="30" fill="url(#st)" stroke="#111" stroke-width="2"/><rect x="10" y="8" width="14" height="14" fill="#fff" stroke="#111" stroke-width="2"/><rect x="263" y="5" width="194" height="20" fill="#fff"/><text x="360.0" y="20" text-anchor="middle" font-size="13" font-weight="700" fill="#111" font-family="JetBrains Mono,DejaVu Sans Mono,Consolas,ui-monospace,monospace">05 figma/code-connect</text>
+<text x="706" y="50" fill="#555555" font-size="12" text-anchor="end" font-family="JetBrains Mono,DejaVu Sans Mono,Consolas,ui-monospace,monospace">d1c3408 · 2026-12-09</text>
+<rect x="19" y="67" width="160" height="104" fill="#111"/><rect x="16" y="64" width="160" height="104" fill="url(#d1)" stroke="#111" stroke-width="2"/>
+<rect x="16" y="64" width="160" height="22" fill="#fff" stroke="#111" stroke-width="2"/><text x="26" y="80" fill="#111" font-size="12" font-weight="700">1 插件开发</text>
+<text x="26" y="104" fill="#111" font-size="12">—</text>
+<rect x="195" y="67" width="160" height="104" fill="#111"/><rect x="192" y="64" width="160" height="104" fill="#fff" stroke="#111" stroke-width="2"/>
+<rect x="192" y="64" width="160" height="22" fill="#ff6a00" stroke="#111" stroke-width="2"/><text x="202" y="80" fill="#111" font-size="12" font-weight="700">2 规范检查</text>
+<text x="202" y="104" fill="#111" font-size="12">组件命名对齐代码</text>
+<rect x="371" y="67" width="160" height="104" fill="#111"/><rect x="368" y="64" width="160" height="104" fill="url(#d1)" stroke="#111" stroke-width="2"/>
+<rect x="368" y="64" width="160" height="22" fill="#fff" stroke="#111" stroke-width="2"/><text x="378" y="80" fill="#111" font-size="12" font-weight="700">3 状态与标注</text>
+<text x="378" y="104" fill="#111" font-size="12">—</text>
+<rect x="547" y="67" width="160" height="104" fill="#111"/><rect x="544" y="64" width="160" height="104" fill="#fff" stroke="#111" stroke-width="2"/>
+<rect x="544" y="64" width="160" height="22" fill="#ff6a00" stroke="#111" stroke-width="2"/><text x="554" y="80" fill="#111" font-size="12" font-weight="700">4 交付研发</text>
+<text x="554" y="104" fill="#111" font-size="12">Dev Mode 代码片段</text>
+<rect x="16" y="184" width="75" height="22" fill="#fff" stroke="#111" stroke-width="1.5" stroke-dasharray="2 2"/><text x="24" y="199" fill="#111" font-size="12" font-family="JetBrains Mono,DejaVu Sans Mono,Consolas,ui-monospace,monospace">Dev Mode</text>
+<rect x="99.2" y="184" width="64" height="22" fill="#fff" stroke="#111" stroke-width="1.5" stroke-dasharray="2 2"/><text x="107.2" y="199" fill="#111" font-size="12" font-family="JetBrains Mono,DejaVu Sans Mono,Consolas,ui-monospace,monospace">组件映射</text>
+<text x="16" y="232" fill="#111" font-size="11">适配 27/40</text>
+<rect x="16" y="238" width="8" height="10" fill="#111"/>
+<rect x="26" y="238" width="8" height="10" fill="#111"/>
+<rect x="36" y="238" width="8" height="10" fill="#111"/>
+<rect x="46" y="238" width="8" height="10" fill="#111"/>
+<rect x="56" y="238" width="8" height="10" fill="#111"/>
+<rect x="66" y="238" width="8" height="10" fill="#111"/>
+<rect x="76" y="238" width="8" height="10" fill="#111"/>
+<rect x="86" y="238" width="8" height="10" fill="#111"/>
+<rect x="96" y="238" width="8" height="10" fill="url(#d1)"/>
+<rect x="106" y="238" width="8" height="10" fill="url(#d1)"/>
+<rect x="116" y="238" width="8" height="10" fill="url(#d1)"/>
+<rect x="126" y="238" width="8" height="10" fill="url(#d1)"/>
+<text x="152" y="232" fill="#111" font-size="11">协同 22/30</text>
+<rect x="152" y="238" width="8" height="10" fill="#111"/>
+<rect x="162" y="238" width="8" height="10" fill="#111"/>
+<rect x="172" y="238" width="8" height="10" fill="#111"/>
+<rect x="182" y="238" width="8" height="10" fill="#111"/>
+<rect x="192" y="238" width="8" height="10" fill="#111"/>
+<rect x="202" y="238" width="8" height="10" fill="#111"/>
+<rect x="212" y="238" width="8" height="10" fill="#111"/>
+<rect x="222" y="238" width="8" height="10" fill="#111"/>
+<rect x="232" y="238" width="8" height="10" fill="#111"/>
+<rect x="242" y="238" width="8" height="10" fill="url(#d1)"/>
+<rect x="252" y="238" width="8" height="10" fill="url(#d1)"/>
+<rect x="262" y="238" width="8" height="10" fill="url(#d1)"/>
+<text x="288" y="232" fill="#111" font-size="11">追踪 15/20</text>
+<rect x="288" y="238" width="8" height="10" fill="#111"/>
+<rect x="298" y="238" width="8" height="10" fill="#111"/>
+<rect x="308" y="238" width="8" height="10" fill="#111"/>
+<rect x="318" y="238" width="8" height="10" fill="#111"/>
+<rect x="328" y="238" width="8" height="10" fill="#111"/>
+<rect x="338" y="238" width="8" height="10" fill="#111"/>
+<rect x="348" y="238" width="8" height="10" fill="#111"/>
+<rect x="358" y="238" width="8" height="10" fill="#111"/>
+<rect x="368" y="238" width="8" height="10" fill="#111"/>
+<rect x="378" y="238" width="8" height="10" fill="url(#d1)"/>
+<rect x="388" y="238" width="8" height="10" fill="url(#d1)"/>
+<rect x="398" y="238" width="8" height="10" fill="url(#d1)"/>
+<text x="424" y="232" fill="#111" font-size="11">维护 10/10</text>
+<rect x="424" y="238" width="8" height="10" fill="#111"/>
+<rect x="434" y="238" width="8" height="10" fill="#111"/>
+<rect x="444" y="238" width="8" height="10" fill="#111"/>
+<rect x="454" y="238" width="8" height="10" fill="#111"/>
+<rect x="464" y="238" width="8" height="10" fill="#111"/>
+<rect x="474" y="238" width="8" height="10" fill="#111"/>
+<rect x="484" y="238" width="8" height="10" fill="#111"/>
+<rect x="494" y="238" width="8" height="10" fill="#111"/>
+<rect x="504" y="238" width="8" height="10" fill="#111"/>
+<rect x="514" y="238" width="8" height="10" fill="#111"/>
+<rect x="524" y="238" width="8" height="10" fill="#111"/>
+<rect x="534" y="238" width="8" height="10" fill="#111"/>
+<text x="592" y="250" fill="#111" font-size="28" font-weight="700" font-family="JetBrains Mono,DejaVu Sans Mono,Consolas,ui-monospace,monospace">74</text><rect x="562" y="262" width="142" height="26" fill="#fff" stroke="#111" stroke-width="2"/><text x="633" y="280" fill="#111" font-size="13" font-weight="700" text-anchor="middle">文档核验</text>
+<text x="16" y="284" fill="#555555" font-size="11">★1,625 · MIT</text></svg>

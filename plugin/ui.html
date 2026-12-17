@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>Handoff Tidy</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:12px/1.5 Inter,"PingFang SC","Noto Sans SC",system-ui,sans-serif;color:#111;background:#fff}
+.tabs{display:flex;gap:4px;padding:8px;border-bottom:1px solid #111}
+.tabs button{flex:1;border:1px solid #111;background:#fff;padding:6px 4px;font:inherit;cursor:pointer}
+.tabs button[aria-selected=true]{background:#111;color:#fff}
+section{padding:8px}section[hidden]{display:none}
+.row{display:flex;gap:8px;align-items:center;margin:0 0 8px}
+select,button.act{font:inherit;border:1px solid #111;background:#fff;padding:4px 8px}
+button.act.primary{background:#ff6a00;border-color:#111;color:#111;font-weight:700}
+button:focus-visible,select:focus-visible{outline:2px solid #ff6a00;outline-offset:1px}
+.sum{display:grid;grid-template-columns:1fr auto;gap:2px 8px;margin:0 0 8px;padding:6px;border:1px dashed #111}
+ul{list-style:none;margin:0;padding:0;max-height:330px;overflow:auto;border-top:1px solid #111}
+li{padding:5px 2px;border-bottom:1px solid #ddd;cursor:pointer}li:hover{background:#f2f2f2}
+.it{all:unset;display:block;width:100%;box-sizing:border-box;cursor:pointer}.it:focus-visible{outline:2px solid #ff6a00;outline-offset:1px}li b{display:block}.lv-error b::before{content:"■ ";color:#ff6a00}.lv-warn b::before{content:"□ "}
+table{width:100%;border-collapse:collapse}td{border-bottom:1px solid #ddd;padding:4px 2px;vertical-align:top;word-break:break-all}td.to{font-weight:700}
+.msg{min-height:18px;margin-top:8px;color:#444}
+th{text-align:left;font-weight:400;color:#444;border-bottom:1px solid #111;padding:2px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style></head>
+<body>
+<main>
+<h1 class="sr">Handoff Tidy 交付整理</h1>
+<div role="tablist" class="tabs" aria-label="功能">
+  <button role="tab" aria-selected="true" data-tab="check">规范检查</button>
+  <button role="tab" aria-selected="false" data-tab="rename">批量命名</button>
+  <button role="tab" aria-selected="false" data-tab="make">状态表 / 标注</button>
+</div>
+<section id="check" role="tabpanel">
+  <div class="row"><label>网格 <select id="grid"><option value="4">4</option><option value="8">8</option></select></label><button class="act" id="rescan">重新检查</button></div>
+  <div class="sum" id="sum"></div>
+  <ul id="issues" aria-label="问题列表，点击或按 Enter 在画布上选中图层"></ul>
+</section>
+<section id="rename" role="tabpanel" hidden>
+  <div class="row"><label>风格 <select id="style"><option value="slash">btn/登录</option><option value="kebab">btn-登录</option><option value="bem">页面__btn--登录</option></select></label><button class="act primary" id="apply">应用重命名</button></div>
+  <p id="rnote">只改默认名（Frame 12、Text 3 这类）；锁定图层、实例内部、已有自定义名的不动。</p>
+  <table aria-label="改名预览"><thead><tr><th scope="col">原名</th><th scope="col"><span aria-hidden="true">→</span><span class="sr">改为</span></th><th scope="col">新名</th></tr></thead><tbody id="renames"></tbody></table>
+</section>
+<section id="make" role="tabpanel" hidden>
+  <p>状态表：给选区（没选就是当前页）里的组件集按 State / 状态 属性展开，缺的状态用橙色虚线框标出。</p>
+  <button class="act primary" id="mkState">生成状态表</button>
+  <p>交互标注：读取原型交互（触发、目标、过渡、时长、缓动），在画板右侧生成标注卡和序号点。</p>
+  <button class="act primary" id="mkNote">生成交互标注</button>
+</section>
+<p class="msg" id="msg" role="status" aria-live="polite"></p>
+</main>
+<script>
+var RULES = { 'naming/default': '默认图层名', 'layer/hidden': '隐藏图层', 'layout/grid': '不在网格上', 'color/unbound': '颜色未绑定样式', 'type/scale': '字号不在阶梯里', 'type/mixed': '混合字号', 'state/missing': '组件缺状态', 'state/no-property': '组件集没有状态属性', 'layer/empty': '空 Frame' };
+function $(id){ return document.getElementById(id); }
+function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+function send(m){ parent.postMessage({ pluginMessage: m }, '*'); }
+document.querySelectorAll('[data-tab]').forEach(function(b){ b.onclick = function(){ document.querySelectorAll('[data-tab]').forEach(function(x){ x.setAttribute('aria-selected', x === b ? 'true' : 'false'); $(x.dataset.tab).hidden = x !== b; }); }; });
+$('grid').onchange = $('rescan').onclick = function(){ send({ type: 'scan', grid: +$('grid').value }); };
+$('style').onchange = function(){ send({ type: 'scan', style: $('style').value }); };
+$('apply').onclick = function(){ send({ type: 'rename-apply', style: $('style').value }); };
+$('mkState').onclick = function(){ send({ type: 'state-table' }); };
+$('mkNote').onclick = function(){ send({ type: 'annotate' }); };
+window.onmessage = function(e){
+  var m = e.data && e.data.pluginMessage; if (!m) return;
+  if (m.type === 'report') {
+    var keys = Object.keys(m.by);
+    $('sum').innerHTML = '<span>范围</span><b>' + (m.scope === 'selection' ? '选区' : '当前页') + '</b>' + (keys.length ? keys.map(function(k){ return '<span>' + esc(RULES[k] || k) + '</span><b>' + m.by[k] + '</b>'; }).join('') : '<span>没有发现问题</span><b>0</b>');
+    $('issues').innerHTML = m.issues.map(function(i){ return '<li class="lv-' + i.level + '"><button type="button" class="it" data-id="' + esc(i.id) + '"><b>' + esc(i.name) + '</b>' + esc(RULES[i.rule] || i.rule) + '：' + esc(i.msg) + '</button></li>'; }).join('');
+    $('renames').innerHTML = m.renames.length ? m.renames.map(function(r){ return '<tr><td>' + esc(r.from) + '</td><td>→</td><td class="to">' + esc(r.to) + '</td></tr>'; }).join('') : '<tr><td>没有需要改的默认名</td></tr>';
+    $('apply').disabled = !m.renames.length;
+  } else if (m.type === 'done') { $('msg').textContent = m.msg || ('已重命名 ' + m.count + ' 个图层，可用 Ctrl/Cmd+Z 撤销'); }
+  else if (m.type === 'error') { $('msg').textContent = '出错：' + m.message; }
+};
+$('issues').onclick = function(e){ var b = e.target.closest('[data-id]'); if (b) send({ type: 'select', id: b.dataset.id }); };
+</script>
+</body></html>

@@ -1,0 +1,31 @@
+{
+  "name": "Handoff Tidy（交付整理 · 示例）",
+  "id": "0000000000000000000",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "editorType": [
+    "figma"
+  ],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": [
+      "none"
+    ],
+    "reasoning": "插件只处理当前文件里的图层，不联网"
+  },
+  "menu": [
+    {
+      "name": "检查与重命名面板",
+      "command": "panel"
+    },
+    {
+      "name": "生成组件状态表",
+      "command": "state-table"
+    },
+    {
+      "name": "生成交互标注",
+      "command": "annotate"
+    }
+  ]
+}

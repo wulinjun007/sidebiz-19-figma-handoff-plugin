@@ -1,0 +1,35 @@
+{
+ "source": "thomas-lowry/figma-plugins-on-github plugins/README.md（浅克隆 d868fb1）",
+ "lines": 705,
+ "keywords": [
+  "annotat",
+  "redline",
+  "handoff",
+  "spec",
+  "state",
+  "variant",
+  "rename",
+  "lint",
+  "naming",
+  "measure"
+ ],
+ "hits": [
+  [
+   "eBay/figma-include-accessibility-annotations",
+   "无障碍标注"
+  ],
+  [
+   "ph1p/figma-measure",
+   "尺寸标注"
+  ],
+  [
+   "basiclines/figma-super-tidy",
+   "按位置对齐、重命名、排序画板"
+  ],
+  [
+   "destefanis/design-lint",
+   "样式缺失检查"
+  ]
+ ],
+ "conclusion": "没有读原型交互生成标注的条目（清单不全）"
+}
