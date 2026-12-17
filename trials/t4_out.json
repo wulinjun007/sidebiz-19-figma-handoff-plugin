@@ -1,0 +1,221 @@
+{
+ "at": "2026-12-17T01:22:19.495Z",
+ "summary": {
+  "checks": 20,
+  "passed": 20,
+  "issues": 34,
+  "renames": 16,
+  "missingStates": 5,
+  "annotations": 3
+ },
+ "checks": [
+  {
+   "name": "整页扫描：8 类问题条数与手算一致（共 34 条）",
+   "pass": true,
+   "info": "{\"naming/default\":17,\"color/unbound\":8,\"type/scale\":2,\"layout/grid\":2,\"layer/hidden\":1,\"state/missing\":2,\"state/no-property\":1,\"layer/empty\":1} 共 34"
+  },
+  {
+   "name": "重命名计划：16 个默认名图层（锁定的 1 个、实例内部 1 个不动）",
+   "pass": true,
+   "info": "16"
+  },
+  {
+   "name": "角色推断：屏幕 / 输入框 / 按钮 / 分隔线 / 隐藏组",
+   "pass": true,
+   "info": "{\"1:1\":\"screen/欢迎回来\",\"1:2\":\"text/欢迎回来\",\"1:4\":\"input/手机号\",\"1:5\":\"text/手机号\",\"1:6\":\"btn/登录\",\"1:7\":\"text/登录\",\"1:9\":\"divider\",\"1:10\":\"group/旧版提示\",\"1:11\":\"bg\",\"1:12\":\"text/旧版提示\",\"2:1\":\"screen/首页\",\"2:2\":\"text/首页\",\"2:3\":\"box\",\"3:1\":\"box/找回密码\",\"3:2\":\"text/找回密码\",\"6:1\":\"box\"}"
+  },
+  {
+   "name": "命名风格：slash / kebab / BEM",
+   "pass": true,
+   "info": "btn-登录 | 欢迎回来__btn--登录 | 欢迎回来"
+  },
+  {
+   "name": "应用后：16 个改名，锁定图层、实例内部、自定义名都没变",
+   "pass": true,
+   "info": "16"
+  },
+  {
+   "name": "应用后重扫：默认名只剩锁定的 1 个；commitUndo 被调用",
+   "pass": true,
+   "info": "1"
+  },
+  {
+   "name": "网格改为 8：越界条数（手算 11）",
+   "pass": true,
+   "info": "11"
+  },
+  {
+   "name": "状态表：只给有 State 属性的组件集生成 1 张；5 个已有状态做成实例、5 个缺失状态做成橙色虚线占位",
+   "pass": true,
+   "info": "{\"tables\":1,\"missing\":5,\"ph\":5,\"inst\":5}"
+  },
+  {
+   "name": "状态表放在组件集右侧 80 px，不压住原图层",
+   "pass": true,
+   "info": "500,960"
+  },
+  {
+   "name": "中文字体加载失败时退回 Inter，不报错",
+   "pass": true,
+   "info": "[\"Noto Sans SC|Regular\"]"
+  },
+  {
+   "name": "交互标注：2 张卡（登录页、首页）、3 个标注点",
+   "pass": true,
+   "info": "2/3"
+  },
+  {
+   "name": "标注文字：触发、目标（用改名后的名字）、过渡、时长、缓动",
+   "pass": true,
+   "info": "交互标注 · 欢迎回来 ｜ 1  btn/登录 ｜ 点击 → 跳转到「screen/首页」 · 智能动画 300 ms · 缓出 ｜ 2  link/忘记密码 ｜ 点击 → 打开浮层「box/找回密码」 · 溶解 200 ms · 缓入缓出 ｜ 交互标注 · 首页 ｜ 3  box ｜ 点击 → 返回上一页"
+  },
+  {
+   "name": "标注点落在触发图层的绝对坐标上",
+   "pass": true,
+   "info": "14,266"
+  },
+  {
+   "name": "只选「首页」：重命名范围缩到 3 个，扫描范围是选区",
+   "pass": true,
+   "info": "3 selection"
+  },
+  {
+   "name": "只选没有 State 属性的组件集：不生成状态表，给出原因",
+   "pass": true,
+   "info": "组件集都没有 State / 状态 属性，先补属性再生成"
+  },
+  {
+   "name": "选区里没有原型交互：不生成标注",
+   "pass": true,
+   "info": "范围内没有设置原型交互（Prototype）的图层"
+  },
+  {
+   "name": "一个字体都加载不了：报错消息回到面板，插件不崩",
+   "pass": true,
+   "info": "[{\"type\":\"error\",\"message\":\"Error: The font \\\"Inter Regular\\\" could not be loaded\"}]"
+  },
+  {
+   "name": "模拟器反向对照：未加载字体就写 characters 会抛错",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "模拟器不提供已废弃的同步 getNodeById（dynamic-page 下不可用）",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "菜单命令 state-table 直接生成状态表",
+   "pass": true,
+   "info": "生成 1 张状态表，标出 5 个缺失状态"
+  }
+ ],
+ "firstReportBy": {
+  "naming/default": 17,
+  "color/unbound": 8,
+  "type/scale": 2,
+  "layout/grid": 2,
+  "layer/hidden": 1,
+  "state/missing": 2,
+  "state/no-property": 1,
+  "layer/empty": 1
+ },
+ "renames": [
+  {
+   "id": "1:1",
+   "from": "Frame 1",
+   "to": "screen/欢迎回来",
+   "role": "screen"
+  },
+  {
+   "id": "1:2",
+   "from": "Text 1",
+   "to": "text/欢迎回来",
+   "role": "text"
+  },
+  {
+   "id": "1:4",
+   "from": "Frame 2",
+   "to": "input/手机号",
+   "role": "input"
+  },
+  {
+   "id": "1:5",
+   "from": "Text 3",
+   "to": "text/手机号",
+   "role": "text"
+  },
+  {
+   "id": "1:6",
+   "from": "Frame 3",
+   "to": "btn/登录",
+   "role": "btn"
+  },
+  {
+   "id": "1:7",
+   "from": "Text 4",
+   "to": "text/登录",
+   "role": "text"
+  },
+  {
+   "id": "1:9",
+   "from": "Rectangle 4",
+   "to": "divider",
+   "role": "divider"
+  },
+  {
+   "id": "1:10",
+   "from": "Group 7",
+   "to": "group/旧版提示",
+   "role": "group"
+  },
+  {
+   "id": "1:11",
+   "from": "Rectangle 5",
+   "to": "bg",
+   "role": "bg"
+  },
+  {
+   "id": "1:12",
+   "from": "Text 6",
+   "to": "text/旧版提示",
+   "role": "text"
+  },
+  {
+   "id": "2:1",
+   "from": "Frame 9",
+   "to": "screen/首页",
+   "role": "screen"
+  },
+  {
+   "id": "2:2",
+   "from": "Text 10",
+   "to": "text/首页",
+   "role": "text"
+  },
+  {
+   "id": "2:3",
+   "from": "Frame 11",
+   "to": "box",
+   "role": "box"
+  },
+  {
+   "id": "3:1",
+   "from": "Frame 10",
+   "to": "box/找回密码",
+   "role": "box"
+  },
+  {
+   "id": "3:2",
+   "from": "Text 12",
+   "to": "text/找回密码",
+   "role": "text"
+  },
+  {
+   "id": "6:1",
+   "from": "Frame 13",
+   "to": "box",
+   "role": "box"
+  }
+ ]
+}

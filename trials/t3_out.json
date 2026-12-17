@@ -1,0 +1,86 @@
+{
+ "at": "2026-12-17T01:07:16.426Z",
+ "tool": "@create-figma-plugin/build 4.0.3",
+ "install": 0,
+ "build": {
+  "exit": 0,
+  "ms": 2250,
+  "log": [
+   "info Typechecking...",
+   "success Typechecked in 1.257s",
+   "info Building...",
+   "success Built in 0.028s"
+  ]
+ },
+ "manifest": {
+  "api": "1.0.0",
+  "editorType": [
+   "figma"
+  ],
+  "id": "0000000000000000000",
+  "name": "Handoff Tidy（交付整理 · 示例）",
+  "main": "build/main.js",
+  "menu": [
+   {
+    "name": "检查与重命名面板",
+    "command": "src/main.ts--default"
+   },
+   {
+    "name": "生成组件状态表",
+    "command": "src/main.ts--default"
+   },
+   {
+    "name": "生成交互标注",
+    "command": "src/main.ts--default"
+   }
+  ],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+   "allowedDomains": [
+    "none"
+   ],
+   "reasoning": "插件只处理当前文件里的图层，不联网"
+  }
+ },
+ "mainBytes": 13271,
+ "sameAsHand": [
+  [
+   "name",
+   true
+  ],
+  [
+   "id",
+   true
+  ],
+  [
+   "api",
+   true
+  ],
+  [
+   "documentAccess",
+   true
+  ]
+ ],
+ "negative": {
+  "exit": 1,
+  "log": [
+   "error TypeScript error",
+   "    src/main.ts:284:19 - error TS2551: Property 'selectoin' does not exist on type 'PageNode'. Did you mean 'selection'?",
+   "    284 figma.currentPage.selectoin;"
+  ]
+ },
+ "summary": {
+  "buildExit": 0,
+  "ms": 2250,
+  "mainBytes": 13271,
+  "menu": 3,
+  "documentAccess": "dynamic-page",
+  "sameFields": [
+   "name",
+   "id",
+   "api",
+   "documentAccess"
+  ],
+  "negExit": 1
+ }
+}

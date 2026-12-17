@@ -1,0 +1,38 @@
+{
+  "name": "handoff-tidy-cfp",
+  "private": true,
+  "type": "module",
+  "devDependencies": {},
+  "scripts": {
+    "build": "build-figma-plugin --typecheck --minify"
+  },
+  "figma-plugin": {
+    "editorType": [
+      "figma"
+    ],
+    "id": "0000000000000000000",
+    "name": "Handoff Tidy（交付整理 · 示例）",
+    "main": "src/main.ts",
+    "documentAccess": "dynamic-page",
+    "networkAccess": {
+      "allowedDomains": [
+        "none"
+      ],
+      "reasoning": "插件只处理当前文件里的图层，不联网"
+    },
+    "menu": [
+      {
+        "name": "检查与重命名面板",
+        "main": "src/main.ts"
+      },
+      {
+        "name": "生成组件状态表",
+        "main": "src/main.ts"
+      },
+      {
+        "name": "生成交互标注",
+        "main": "src/main.ts"
+      }
+    ]
+  }
+}

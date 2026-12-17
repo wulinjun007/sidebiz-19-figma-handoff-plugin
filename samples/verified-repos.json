@@ -1,0 +1,218 @@
+{
+ "queried": "2026-12-17 08:55:55 – 08:57:56",
+ "tz": "Asia/Shanghai",
+ "included": [
+  {
+   "rank": 1,
+   "name": "figma/plugin-typings",
+   "stars": 258,
+   "lic": "MIT",
+   "sha": "6ae1712",
+   "date": "2026-11-20",
+   "score": 95,
+   "status": "实测通过"
+  },
+  {
+   "rank": 2,
+   "name": "figma/eslint-plugin-figma-plugins",
+   "stars": 40,
+   "lic": "MIT",
+   "sha": "dc97fce",
+   "date": "2025-12-06",
+   "score": 92,
+   "status": "实测通过"
+  },
+  {
+   "rank": 3,
+   "name": "yuanqing/create-figma-plugin",
+   "stars": 1123,
+   "lic": "MIT",
+   "sha": "b441688",
+   "date": "2026-03-21",
+   "score": 90,
+   "status": "实测通过"
+  },
+  {
+   "rank": 4,
+   "name": "figma/plugin-samples",
+   "stars": 1874,
+   "lic": "MIT",
+   "sha": "03131be",
+   "date": "2026-03-23",
+   "score": 83,
+   "status": "文档核验"
+  },
+  {
+   "rank": 5,
+   "name": "figma/code-connect",
+   "stars": 1625,
+   "lic": "MIT",
+   "sha": "d1c3408",
+   "date": "2026-12-09",
+   "score": 74,
+   "status": "文档核验"
+  },
+  {
+   "rank": 6,
+   "name": "tokens-studio/figma-plugin",
+   "stars": 1639,
+   "lic": "MIT",
+   "sha": "91e9d6c",
+   "date": "2026-12-14",
+   "score": 73,
+   "status": "文档核验"
+  },
+  {
+   "rank": 7,
+   "name": "destefanis/design-lint",
+   "stars": 523,
+   "lic": "MIT",
+   "sha": "4c3c40c",
+   "date": "2023-11-16",
+   "score": 71,
+   "status": "文档核验"
+  },
+  {
+   "rank": 8,
+   "name": "GLips/Figma-Context-MCP",
+   "stars": 16451,
+   "lic": "MIT",
+   "sha": "c083d65",
+   "date": "2026-06-25",
+   "score": 69,
+   "status": "文档核验"
+  },
+  {
+   "rank": 9,
+   "name": "lukasoppermann/design-tokens",
+   "stars": 1132,
+   "lic": "MIT",
+   "sha": "0acc078",
+   "date": "2026-02-16",
+   "score": 66,
+   "status": "文档核验"
+  },
+  {
+   "rank": 10,
+   "name": "nirsky/figma-plugin-react-template",
+   "stars": 477,
+   "lic": "MIT",
+   "sha": "158144e",
+   "date": "2024-03-10",
+   "score": 63,
+   "status": "文档核验"
+  },
+  {
+   "rank": 11,
+   "name": "marcomontalbano/figma-export",
+   "stars": 349,
+   "lic": "MIT",
+   "sha": "98fb4d2",
+   "date": "2026-07-14",
+   "score": 61,
+   "status": "文档核验"
+  },
+  {
+   "rank": 12,
+   "name": "sonnylazuardi/cursor-talk-to-figma-mcp",
+   "stars": 7169,
+   "lic": "MIT",
+   "sha": "ddd90f3",
+   "date": "2026-07-26",
+   "score": 60,
+   "status": "文档核验"
+  },
+  {
+   "rank": 13,
+   "name": "figma/rest-api-spec",
+   "stars": 224,
+   "lic": "MIT",
+   "sha": "af027cd",
+   "date": "2026-10-30",
+   "score": 59,
+   "status": "文档核验"
+  },
+  {
+   "rank": 14,
+   "name": "awdr74100/figwright",
+   "stars": 1752,
+   "lic": "MIT",
+   "sha": "2014518",
+   "date": "2026-12-13",
+   "score": 56,
+   "status": "文档核验"
+  },
+  {
+   "rank": 15,
+   "name": "thomas-lowry/figma-plugin-ds",
+   "stars": 752,
+   "lic": "MIT",
+   "sha": "a060f66",
+   "date": "2021-05-17",
+   "score": 51,
+   "status": "文档核验"
+  },
+  {
+   "rank": 16,
+   "name": "figma/mcp-server-guide",
+   "stars": 2638,
+   "lic": "未查到",
+   "sha": "e148867",
+   "date": "2026-12-15",
+   "score": 50,
+   "status": "文档核验"
+  },
+  {
+   "rank": 17,
+   "name": "react-figma/react-figma",
+   "stars": 2688,
+   "lic": "MIT",
+   "sha": "641d474",
+   "date": "2026-10-27",
+   "score": 48,
+   "status": "文档核验"
+  },
+  {
+   "rank": 18,
+   "name": "thomas-lowry/figma-plugins-on-github",
+   "stars": 868,
+   "lic": "MIT",
+   "sha": "d868fb1",
+   "date": "2026-07-18",
+   "score": 48,
+   "status": "文档核验"
+  },
+  {
+   "rank": 19,
+   "name": "penpot/penpot",
+   "stars": 63550,
+   "lic": "MPL-2.0",
+   "sha": "9646ebd",
+   "date": "2026-12-17",
+   "score": 46,
+   "status": "文档核验"
+  },
+  {
+   "rank": 20,
+   "name": "elliot-vandervinne/bem-renamer",
+   "stars": 2,
+   "lic": "未声明",
+   "sha": "33f2a23",
+   "date": "2026-05-21",
+   "score": 30,
+   "status": "文档核验"
+  }
+ ],
+ "excluded": {
+  "okotoki/figma-plugin-helpers": "两个连接器都查询失败（仓库不可访问）",
+  "plugma/plugma": "两个连接器都查询失败（仓库不可访问）",
+  "rodi01/RenameIt": "已归档，且是 Sketch 插件",
+  "figma/figma-api-demo": "已归档（2021）",
+  "figma/widget-samples": "FigJam 小组件示例，最后提交 2022-10，无许可证",
+  "BuilderIO/figma-html": "README 写明项目已迁移到浏览器扩展",
+  "CoconutGoodie/figma-plugin-react-vite": "代码用 CC BY-SA 4.0 许可，复用会带传染条款",
+  "richardguerre/figma-name-lint": "1 星，2021 年后无更新，无许可证",
+  "bluescaban/CaptainComponent": "1 星，无许可证",
+  "ChinaCarlos/figma-agent-kit": "7 星，和 MCP 类重复"
+ }
+}

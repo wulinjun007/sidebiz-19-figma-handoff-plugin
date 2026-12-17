@@ -1,0 +1,46 @@
+{
+ "at": "2026-12-17T01:22:22.988Z",
+ "t1": {
+  "tool": "@figma/plugin-typings 1.143.0 + typescript 5.9.3",
+  "pass": {
+   "exit": 0,
+   "errors": 0,
+   "lines": []
+  },
+  "negative": {
+   "exit": 2,
+   "errors": 1,
+   "lines": [
+    "lint/negative.ts(286,16): error TS2339: Property 'nmae' does not exist on type 'SceneNode'.",
+    "  Property 'nmae' does not exist on type 'SliceNode'."
+   ]
+  }
+ },
+ "t2": {
+  "tool": "@figma/eslint-plugin-figma-plugins 1.0.0（recommended）",
+  "pass": {
+   "errors": 0,
+   "warnings": 0,
+   "rules": []
+  },
+  "negative": {
+   "errors": 2,
+   "warnings": 1,
+   "rules": [
+    "@figma/figma-plugins/ban-deprecated-sync-methods:287",
+    "@figma/figma-plugins/dynamic-page-find-method-advice:288",
+    "@figma/figma-plugins/ban-deprecated-sync-prop-getters:290"
+   ]
+  }
+ },
+ "summary": {
+  "tscErrors": 0,
+  "tscNegErrors": 1,
+  "lintProblems": 0,
+  "lintNegRules": [
+   "@figma/figma-plugins/ban-deprecated-sync-methods",
+   "@figma/figma-plugins/dynamic-page-find-method-advice",
+   "@figma/figma-plugins/ban-deprecated-sync-prop-getters"
+  ]
+ }
+}

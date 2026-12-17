@@ -1,0 +1,597 @@
+{
+ "queriedFrom": "2026-12-17T00:55:55.968Z",
+ "queriedTo": "2026-12-17T00:57:14.900Z",
+ "note": "GitHub connector: searchRepositories repo:精确查询 + listCommits perPage 1",
+ "repos": [
+  {
+   "name": "figma/plugin-samples",
+   "info": {
+    "full": "figma/plugin-samples",
+    "stars": 1874,
+    "license": "MIT",
+    "archived": false,
+    "desc": "🔌 Sample Figma plugins.",
+    "pushed": "2026-03-23T13:37:29Z",
+    "lang": "TypeScript",
+    "url": "https://github.com/figma/plugin-samples"
+   },
+   "commit": {
+    "sha": "03131be",
+    "date": "2026-03-23T13:37:29Z",
+    "msg": "Fix broken README link"
+   },
+   "err": ""
+  },
+  {
+   "name": "figma/plugin-typings",
+   "info": {
+    "full": "figma/plugin-typings",
+    "stars": 258,
+    "license": "MIT",
+    "archived": false,
+    "desc": "Typings for the Figma Plugin API",
+    "pushed": "2026-11-19T18:12:16Z",
+    "lang": "Shell",
+    "url": "https://github.com/figma/plugin-typings"
+   },
+   "commit": {
+    "sha": "6ae1712",
+    "date": "2026-11-19T18:12:09Z",
+    "msg": "1.143.0"
+   },
+   "err": ""
+  },
+  {
+   "name": "figma/eslint-plugin-figma-plugins",
+   "info": {
+    "full": "figma/eslint-plugin-figma-plugins",
+    "stars": 40,
+    "license": "MIT",
+    "archived": false,
+    "desc": "typescript-eslint rules for plugins",
+    "pushed": "2025-12-05T18:13:09Z",
+    "lang": "TypeScript",
+    "url": "https://github.com/figma/eslint-plugin-figma-plugins"
+   },
+   "commit": {
+    "sha": "dc97fce",
+    "date": "2025-12-05T18:11:49Z",
+    "msg": "add flat config support (#38)"
+   },
+   "err": ""
+  },
+  {
+   "name": "yuanqing/create-figma-plugin",
+   "info": {
+    "full": "yuanqing/create-figma-plugin",
+    "stars": 1123,
+    "license": "MIT",
+    "archived": false,
+    "desc": ":battery: The comprehensive toolkit for developing plugins and widgets for Figma",
+    "pushed": "2026-03-21T14:52:11Z",
+    "lang": "TypeScript",
+    "url": "https://github.com/yuanqing/create-figma-plugin"
+   },
+   "commit": {
+    "sha": "b441688",
+    "date": "2026-03-21T14:52:10Z",
+    "msg": "Merge pull request #273 from chesterhow/main"
+   },
+   "err": ""
+  },
+  {
+   "name": "destefanis/design-lint",
+   "info": {
+    "full": "destefanis/design-lint",
+    "stars": 523,
+    "license": "MIT",
+    "archived": false,
+    "desc": "A design linting plugin for Figma.",
+    "pushed": "2024-01-12T10:26:16Z",
+    "lang": "TypeScript",
+    "url": "https://github.com/destefanis/design-lint"
+   },
+   "commit": {
+    "sha": "4c3c40c",
+    "date": "2023-11-16T03:16:42Z",
+    "msg": "Add a protection against null image styles"
+   },
+   "err": ""
+  },
+  {
+   "name": "nirsky/figma-plugin-react-template",
+   "info": {
+    "full": "nirsky/figma-plugin-react-template",
+    "stars": 477,
+    "license": "MIT",
+    "archived": false,
+    "desc": "Quickstart your Figma Plugin with this template and tooling.",
+    "pushed": "2024-09-01T21:01:57Z",
+    "lang": "TypeScript",
+    "url": "https://github.com/nirsky/figma-plugin-react-template"
+   },
+   "commit": {
+    "sha": "158144e",
+    "date": "2024-03-10T12:14:24Z",
+    "msg": "chore: bump postcss from 8.4.20 to 8.4.35 (#41)"
+   },
+   "err": ""
+  },
+  {
+   "name": "lukasoppermann/design-tokens",
+   "info": {
+    "full": "lukasoppermann/design-tokens",
+    "stars": 1132,
+    "license": "MIT",
+    "archived": false,
+    "desc": "🎨 Figma plugin to export design tokens to json in an amazon style dictionary compatible format.",
+    "pushed": "2026-02-16T09:28:58Z",
+    "lang": "TypeScript",
+    "url": "https://github.com/lukasoppermann/design-tokens"
+   },
+   "commit": {
+    "sha": "0acc078",
+    "date": "2026-02-16T09:27:31Z",
+    "msg": "add excludeExtensionProp in UrlExportSettings"
+   },
+   "err": ""
+  },
+  {
+   "name": "tokens-studio/figma-plugin",
+   "info": {
+    "full": "tokens-studio/figma-plugin",
+    "stars": 1639,
+    "license": "MIT",
+    "archived": false,
+    "desc": "Official repository of the plugin 'Tokens Studio for Figma' (Figma Tokens)",
+    "pushed": "2026-12-16T08:00:05Z",
+    "lang": "TypeScript",
+    "url": "https://github.com/tokens-studio/figma-plugin"
+   },
+   "commit": {
+    "sha": "91e9d6c",
+    "date": "2026-12-14T07:55:35Z",
+    "msg": "docs: add security policy (#4051)"
+   },
+   "err": ""
+  },
+  {
+   "name": "BuilderIO/figma-html",
+   "info": {
+    "full": "BuilderIO/figma-html",
+    "stars": 3730,
+    "license": "MIT",
+    "archived": false,
+    "desc": "Convert any website to editable Figma designs",
+    "pushed": "2025-08-19T19:28:22Z",
+    "lang": "TypeScript",
+    "url": "https://github.com/BuilderIO/figma-html"
+   },
+   "commit": {
+    "sha": "2b24434",
+    "date": "2025-08-19T19:28:22Z",
+    "msg": "Merge pull request #161 from rohitranjan-2702/fix/fix-extension-url"
+   },
+   "err": ""
+  },
+  {
+   "name": "figma/widget-samples",
+   "info": {
+    "full": "figma/widget-samples",
+    "stars": 143,
+    "license": null,
+    "archived": false,
+    "desc": "FigJam widget code examples & starter projects using the FigJam Widget API",
+    "pushed": "2024-02-27T21:12:32Z",
+    "lang": "TypeScript",
+    "url": "https://github.com/figma/widget-samples"
+   },
+   "commit": {
+    "sha": "881d952",
+    "date": "2022-10-14T14:32:40Z",
+    "msg": "adds document change widget sample (#22)"
+   },
+   "err": ""
+  },
+  {
+   "name": "okotoki/figma-plugin-helpers",
+   "info": null,
+   "commit": null,
+   "err": "search: ConnectorError: failed to search repositories with query 'repo:okotoki/figma-plugin-helpers': Valida commits: ConnectorError: failed to list commits: : GET https://api.github.com/repos/okotoki/figma-plugin-help",
+   "err2": "repo: ConnectorError: {\n  \"error\": \"scm_repo_not_accessible\",\n  \"provider\": \"github\",\n  \"repo\": \"okotoki/figma-plugin-helpers\" commits: ConnectorError: {\n  \"error\": \"scm_repo_not_accessible\",\n  \"provider\": \"github\",\n  \"repo\": \"okotoki/figma-plugin-helpers\""
+  },
+  {
+   "name": "thomas-lowry/figma-plugin-ds",
+   "info": {
+    "full": "thomas-lowry/figma-plugin-ds",
+    "stars": 752,
+    "license": "MIT",
+    "archived": false,
+    "desc": "A small lightweight design system for use in Figma Plugins",
+    "pushed": "2024-07-02T01:20:32Z",
+    "lang": "SCSS",
+    "url": "https://github.com/thomas-lowry/figma-plugin-ds"
+   },
+   "commit": {
+    "sha": "a060f66",
+    "date": "2021-05-16T16:24:46Z",
+    "msg": "onboarding tip tweaks"
+   },
+   "err": ""
+  },
+  {
+   "name": "GLips/Figma-Context-MCP",
+   "info": {
+    "full": "GLips/Figma-Context-MCP",
+    "stars": 16451,
+    "license": "MIT",
+    "archived": false,
+    "desc": "MCP server to provide Figma layout information to AI coding agents like Cursor",
+    "pushed": "2026-12-08T06:30:42Z",
+    "lang": "TypeScript",
+    "url": "https://github.com/GLips/Figma-Context-MCP"
+   },
+   "commit": {
+    "sha": "c083d65",
+    "date": "2026-06-24T16:12:40Z",
+    "msg": "fix: use canonical style comparison and guard aspect-ratio divide-by-zero (#402)"
+   },
+   "err": " commits: ConnectorError: Grok gateway rejected the tool call (ResourceExhausted): Tool 'github___list_commits",
+   "err2": "",
+   "via": "cursor-github"
+  },
+  {
+   "name": "figma/code-connect",
+   "info": {
+    "full": "figma/code-connect",
+    "stars": 1625,
+    "license": "MIT",
+    "archived": false,
+    "desc": "A tool for connecting your design system components in code with your design system in Figma",
+    "pushed": "2026-12-09T10:40:38Z",
+    "lang": "TypeScript",
+    "url": "https://github.com/figma/code-connect"
+   },
+   "commit": {
+    "sha": "d1c3408",
+    "date": "2026-12-09T10:05:17Z",
+    "msg": "Code Connect v2.2.0"
+   },
+   "err": " commits: Error: Grok gateway call for GitHub failed (Unavailable): MCP server connection failed: MCP client i",
+   "err2": "",
+   "via": "cursor-github"
+  },
+  {
+   "name": "rodi01/RenameIt",
+   "info": {
+    "full": "rodi01/RenameIt",
+    "stars": 1394,
+    "license": "MIT",
+    "archived": true,
+    "desc": "Keep your Sketch files organized, batch rename layers and artboards.",
+    "pushed": "2021-05-07T09:16:03Z",
+    "lang": "JavaScript",
+    "url": "https://github.com/rodi01/RenameIt"
+   },
+   "commit": {
+    "sha": "86f643d",
+    "date": "2021-05-07T09:15:54Z",
+    "msg": "copied appcast"
+   },
+   "err": " commits: Error: Grok gateway call for GitHub failed (DeadlineExceeded): the operation timed out",
+   "err2": "",
+   "via": "cursor-github"
+  },
+  {
+   "name": "plugma/plugma",
+   "info": null,
+   "commit": null,
+   "err": "search: ConnectorError: failed to search repositories with query 'repo:plugma/plugma': Validation Failed\nSea commits: NotRunError: Skipped \"list_commits\" on \"user-GitHub-xai\". This connector already returned a rate-lim",
+   "err2": "repo: ConnectorError: {\n  \"error\": \"scm_repo_not_accessible\",\n  \"provider\": \"github\",\n  \"repo\": \"plugma/plugma\",\n  \"grantUrl\": commits: ConnectorError: {\n  \"error\": \"scm_repo_not_accessible\",\n  \"provider\": \"github\",\n  \"repo\": \"plugma/plugma\",\n  \"grantUrl\":"
+  },
+  {
+   "name": "figma/rest-api-spec",
+   "info": {
+    "full": "figma/rest-api-spec",
+    "stars": 224,
+    "license": "MIT",
+    "archived": false,
+    "desc": "OpenAPI specification and types for the Figma REST API",
+    "pushed": "2026-10-30T15:50:01Z",
+    "url": "https://github.com/figma/rest-api-spec",
+    "lang": null
+   },
+   "commit": {
+    "sha": "af027cd",
+    "date": "2026-10-30T15:37:20Z",
+    "msg": "Updates for v0.47 (#111)"
+   },
+   "err": " commits: NotRunError: Skipped \"list_commits\" on \"user-GitHub-xai\". This connector already returned a rate-lim",
+   "err2": "",
+   "via": "cursor-github"
+  },
+  {
+   "name": "thomas-lowry/figma-plugins-on-github",
+   "info": {
+    "full": "figma/community-resources",
+    "stars": 868,
+    "archived": false,
+    "desc": "A collection of open source plugins, widgets, agent skills, and developer resources for Figma products that have been shared on GitHub.",
+    "pushed": "2026-07-17T21:26:52Z",
+    "lang": null,
+    "url": "https://github.com/figma/community-resources",
+    "license": "MIT",
+    "licenseVia": "LICENSE 文件 (LICENSE)"
+   },
+   "commit": {
+    "sha": "d868fb1",
+    "date": "2026-07-17T21:26:51Z",
+    "msg": "Merge pull request #99 from loshoc/codex/add-localeflow-skill"
+   },
+   "err": "search: ConnectorError: failed to search repositories with query 'repo:thomas-lowry/figma-plugins-on-github' commits: NotRunError: Skipped \"list_commits\" on \"user-GitHub-xai\". This connector already returned a rate-lim",
+   "err2": "",
+   "via": "cursor-github"
+  },
+  {
+   "name": "penpot/penpot",
+   "info": {
+    "full": "penpot/penpot",
+    "stars": 63550,
+    "archived": false,
+    "desc": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
+    "pushed": "2026-12-17T00:10:39Z",
+    "lang": "Clojure",
+    "url": "https://github.com/penpot/penpot",
+    "license": "MPL-2.0",
+    "licenseVia": "LICENSE 文件 (LICENSE)"
+   },
+   "commit": {
+    "sha": "9646ebd",
+    "date": "2026-12-16T22:22:05Z",
+    "msg": ":arrow_up: Update dependency pnpm to v12.29.0 (#13443)"
+   },
+   "err": "search: NotRunError: Skipped \"search_repositories\" on \"user-GitHub-xai\". This connector already returned a r commits: NotRunError: Skipped \"list_commits\" on \"user-GitHub-xai\". This connector already returned a rate-lim",
+   "err2": "",
+   "via": "cursor-github"
+  },
+  {
+   "name": "figma/mcp-server-guide",
+   "info": {
+    "full": "figma/mcp-server-guide",
+    "stars": 2638,
+    "archived": false,
+    "desc": "A guide on how to use the Figma MCP server",
+    "pushed": "2026-12-15T15:26:24Z",
+    "lang": "Python",
+    "url": "https://github.com/figma/mcp-server-guide",
+    "license": "未查到"
+   },
+   "commit": {
+    "sha": "e148867",
+    "date": "2026-12-15T15:26:23Z",
+    "msg": "mcp: Update Figma skills and bump plugin version to 2.2.268 (#149)"
+   },
+   "err": "search: NotRunError: Skipped \"search_repositories\" on \"user-GitHub-xai\". This connector already returned a r commits: NotRunError: Skipped \"list_commits\" on \"user-GitHub-xai\". This connector already returned a rate-lim",
+   "err2": "",
+   "via": "cursor-github"
+  },
+  {
+   "name": "awdr74100/figwright",
+   "info": {
+    "full": "awdr74100/figwright",
+    "stars": 1752,
+    "archived": false,
+    "desc": "Free, two-way Figma MCP server. Turn designs into framework-aware code, and push code back to the canvas. Works with Claude Code, Cursor, Codex, and any MCP cli",
+    "pushed": "2026-12-16T22:08:20Z",
+    "lang": "TypeScript",
+    "url": "https://github.com/awdr74100/figwright",
+    "license": "MIT",
+    "licenseVia": "LICENSE 文件 (LICENSE)"
+   },
+   "commit": {
+    "sha": "2014518",
+    "date": "2026-12-12T17:34:01Z",
+    "msg": "chore(deps): lock file maintenance (#410)"
+   },
+   "err": "search: NotRunError: Skipped \"search_repositories\" on \"user-GitHub-xai\". This connector already returned a r commits: NotRunError: Skipped \"list_commits\" on \"user-GitHub-xai\". This connector already returned a rate-lim",
+   "err2": "",
+   "via": "cursor-github"
+  },
+  {
+   "name": "sonnylazuardi/cursor-talk-to-figma-mcp",
+   "info": {
+    "full": "grab/cursor-talk-to-figma-mcp",
+    "stars": 7169,
+    "archived": false,
+    "desc": "TalkToFigma: MCP integration between AI Agent (Cursor, Claude Code, Codex) and Figma, allowing Agentic AI to communicate with Figma for reading designs and modi",
+    "pushed": "2026-07-26T07:14:26Z",
+    "lang": "JavaScript",
+    "url": "https://github.com/grab/cursor-talk-to-figma-mcp",
+    "license": "MIT",
+    "licenseVia": "LICENSE 文件 (LICENSE)"
+   },
+   "commit": {
+    "sha": "ddd90f3",
+    "date": "2026-07-26T07:14:26Z",
+    "msg": "feat: add set_image_fill, rename_node, create_section and set_parent tools (#185"
+   },
+   "err": "search: NotRunError: Skipped \"search_repositories\" on \"user-GitHub-xai\". This connector already returned a r commits: NotRunError: Skipped \"list_commits\" on \"user-GitHub-xai\". This connector already returned a rate-lim",
+   "err2": "",
+   "via": "cursor-github"
+  },
+  {
+   "name": "react-figma/react-figma",
+   "info": {
+    "full": "react-figma/react-figma",
+    "stars": 2688,
+    "archived": false,
+    "desc": "⚛️ A React renderer for Figma",
+    "pushed": "2026-12-07T04:48:29Z",
+    "lang": "TypeScript",
+    "url": "https://github.com/react-figma/react-figma",
+    "license": "MIT"
+   },
+   "commit": {
+    "sha": "641d474",
+    "date": "2026-10-26T21:26:54Z",
+    "msg": "Merge pull request #661 from react-figma/dependabot/npm_and_yarn/fast-uri-3.1.9"
+   },
+   "err": "search: NotRunError: Skipped \"search_repositories\" on \"user-GitHub-xai\". This connector already returned a r commits: NotRunError: Skipped \"list_commits\" on \"user-GitHub-xai\". This connector already returned a rate-lim",
+   "err2": "",
+   "via": "cursor-github"
+  },
+  {
+   "name": "CoconutGoodie/figma-plugin-react-vite",
+   "info": {
+    "full": "iGoodie/figma-plugin-react-vite",
+    "stars": 169,
+    "archived": false,
+    "desc": "🧩 A figma plugin boilerplate, that simplifies building plugins with React + Vite!",
+    "pushed": "2025-01-08T13:29:32Z",
+    "lang": "TypeScript",
+    "url": "https://github.com/iGoodie/figma-plugin-react-vite",
+    "license": "其他：Attribution-ShareAlike 4.0 International",
+    "licenseVia": "LICENSE 文件 (LICENSE)"
+   },
+   "commit": {
+    "sha": "cd380c4",
+    "date": "2025-01-08T13:29:32Z",
+    "msg": "Merge pull request #14 from CoconutGoodie/dev"
+   },
+   "err": "search: NotRunError: Skipped \"search_repositories\" on \"user-GitHub-xai\". This connector already returned a r commits: NotRunError: Skipped \"list_commits\" on \"user-GitHub-xai\". This connector already returned a rate-lim",
+   "err2": "",
+   "via": "cursor-github"
+  },
+  {
+   "name": "marcomontalbano/figma-export",
+   "info": {
+    "full": "marcomontalbano/figma-export",
+    "stars": 349,
+    "archived": false,
+    "desc": "Export tool for Figma. You can easily and automatically export your Figma components and use them directly into your website.",
+    "pushed": "2026-07-13T19:24:58Z",
+    "lang": "TypeScript",
+    "url": "https://github.com/marcomontalbano/figma-export",
+    "license": "MIT"
+   },
+   "commit": {
+    "sha": "98fb4d2",
+    "date": "2026-07-13T19:24:53Z",
+    "msg": "chore: update workflows"
+   },
+   "err": "search: NotRunError: Skipped \"search_repositories\" on \"user-GitHub-xai\". This connector already returned a r commits: NotRunError: Skipped \"list_commits\" on \"user-GitHub-xai\". This connector already returned a rate-lim",
+   "err2": "",
+   "via": "cursor-github"
+  },
+  {
+   "name": "richardguerre/figma-name-lint",
+   "info": {
+    "full": "richardguerre/figma-name-lint",
+    "stars": 1,
+    "archived": false,
+    "desc": "Figma plugin inspired by Daniel Destefanis's Design Lint plugin, but only for changing default-named elements.",
+    "pushed": "2021-08-15T12:30:45Z",
+    "lang": "TypeScript",
+    "url": "https://github.com/richardguerre/figma-name-lint",
+    "license": "未查到"
+   },
+   "commit": {
+    "sha": "5190890",
+    "date": "2021-08-15T12:30:45Z",
+    "msg": "Update README.md"
+   },
+   "err": "search: NotRunError: Skipped \"search_repositories\" on \"user-GitHub-xai\". This connector already returned a r commits: NotRunError: Skipped \"list_commits\" on \"user-GitHub-xai\". This connector already returned a rate-lim",
+   "err2": "",
+   "via": "cursor-github"
+  },
+  {
+   "name": "elliot-vandervinne/bem-renamer",
+   "info": {
+    "full": "elliot-vandervinne/bem-renamer",
+    "stars": 2,
+    "archived": false,
+    "desc": "Description : tape Figma plugin that automatically renames layers following the BEM naming convention",
+    "pushed": "2026-05-20T23:00:55Z",
+    "lang": null,
+    "url": "https://github.com/elliot-vandervinne/bem-renamer",
+    "license": null
+   },
+   "commit": {
+    "sha": "33f2a23",
+    "date": "2026-05-20T23:00:55Z",
+    "msg": "Delete bemlogo.png.png"
+   },
+   "err": "search: NotRunError: Skipped \"search_repositories\" on \"user-GitHub-xai\". This connector already returned a r commits: NotRunError: Skipped \"list_commits\" on \"user-GitHub-xai\". This connector already returned a rate-lim",
+   "err2": "",
+   "via": "cursor-github"
+  },
+  {
+   "name": "figma/figma-api-demo",
+   "info": {
+    "full": "figma/figma-api-demo",
+    "stars": 1334,
+    "archived": true,
+    "desc": "",
+    "pushed": "2023-04-23T20:29:59Z",
+    "lang": "JavaScript",
+    "url": "https://github.com/figma/figma-api-demo",
+    "license": "MIT"
+   },
+   "commit": {
+    "sha": "3afa225",
+    "date": "2021-03-29T21:47:10Z",
+    "msg": "Merge pull request #25 from penx/patch-1"
+   },
+   "err": "search: NotRunError: Skipped \"search_repositories\" on \"user-GitHub-xai\". This connector already returned a r commits: NotRunError: Skipped \"list_commits\" on \"user-GitHub-xai\". This connector already returned a rate-lim",
+   "err2": "",
+   "via": "cursor-github"
+  },
+  {
+   "name": "bluescaban/CaptainComponent",
+   "info": {
+    "full": "bluescaban/CaptainComponent",
+    "stars": 1,
+    "archived": false,
+    "desc": "AI-powered Figma plugin that analyzes any frame and auto-generates a full atomic design component library with variants, states, and dark/light themes using GPT",
+    "pushed": "2026-04-06T19:27:51Z",
+    "lang": "TypeScript",
+    "url": "https://github.com/bluescaban/CaptainComponent",
+    "license": "未查到"
+   },
+   "commit": {
+    "sha": "721020e",
+    "date": "2026-04-06T19:27:45Z",
+    "msg": "De Duplicator"
+   },
+   "err": "search: NotRunError: Skipped \"search_repositories\" on \"user-GitHub-xai\". This connector already returned a r commits: NotRunError: Skipped \"list_commits\" on \"user-GitHub-xai\". This connector already returned a rate-lim",
+   "err2": "",
+   "via": "cursor-github"
+  },
+  {
+   "name": "ChinaCarlos/figma-agent-kit",
+   "info": {
+    "full": "ChinaCarlos/figma-agent-kit",
+    "stars": 7,
+    "archived": false,
+    "desc": "Open-source Figma plugin + MCP bridge for AI agents (Cursor, Claude Code, Codex). Local WebSocket bridge, MessagePack transport, AI layer rename/grouping.",
+    "pushed": "2026-08-11T12:19:52Z",
+    "lang": "HTML",
+    "url": "https://github.com/ChinaCarlos/figma-agent-kit",
+    "license": "MIT"
+   },
+   "commit": {
+    "sha": "3bcab83",
+    "date": "2026-08-11T12:19:48Z",
+    "msg": "docs: add Korean, Japanese, and Russian locales"
+   },
+   "err": "search: NotRunError: Skipped \"search_repositories\" on \"user-GitHub-xai\". This connector already returned a r commits: NotRunError: Skipped \"list_commits\" on \"user-GitHub-xai\". This connector already returned a rate-lim",
+   "err2": "",
+   "via": "cursor-github"
+  }
+ ],
+ "retry": {
+  "from": "2026-12-17T00:57:33.817Z",
+  "to": "2026-12-17T00:57:56.461Z",
+  "note": "首轮 user-github-xai 触发限流，其余用 cursor-github getRepository + listCommits 补查；许可证缺失的用 GitHub 公开 API 补"
+ }
+}
