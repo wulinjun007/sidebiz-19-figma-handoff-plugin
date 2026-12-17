@@ -1,0 +1,140 @@
+{
+ "at": "2026-12-17T01:24:51.756Z",
+ "base": "https://wulinjun007.github.io/sidebiz-19-figma-handoff-plugin/",
+ "summary": {
+  "checks": 22,
+  "passed": 22,
+  "axe": {
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0
+  },
+  "axeUI": {
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0
+  },
+  "marks": {
+   "marks": 19,
+   "vis": 19,
+   "all": 22,
+   "hidden": 1
+  },
+  "origins": 1
+ },
+ "checks": [
+  {
+   "name": "模拟器运行的就是 plugin/code.js（长度一致），面板是 plugin/ui.html",
+   "pass": true,
+   "info": "{\"bytes\":18755,\"src\":5816}"
+  },
+  {
+   "name": "插件面板收到首次扫描：当前页 34 条问题",
+   "pass": true,
+   "info": "范围当前页默认图层名17颜色未绑定样式8字号不在阶梯里2不在网格上2隐藏图层1组件缺状态2组件集没有状态属性1空 Frame1"
+  },
+  {
+   "name": "批量命名页签：预览 16 个改名",
+   "pass": true,
+   "info": "16"
+  },
+  {
+   "name": "应用重命名：画布上的名字更新，锁定 / 实例内部不变，面板和 Figma 通知都有提示",
+   "pass": true,
+   "info": "{\"n\":\"btn/登录\",\"locked\":\"Rectangle 8\",\"inst\":\"Text 9\",\"toast\":\"已重命名 16 个图层（可用 Ctrl/Cmd+Z 撤销）\",\"svg\":true} 已重命名 16 个图层，可用 Ctrl/Cmd+Z 撤销"
+  },
+  {
+   "name": "撤销：名字回到 Frame 3",
+   "pass": true,
+   "info": "Frame 3"
+  },
+  {
+   "name": "在画布上点「首页」画板：选区变化，插件改为只扫选区（4 条）",
+   "pass": true,
+   "info": "2:1 / 4"
+  },
+  {
+   "name": "键盘：在问题列表上按 Enter，画布选中对应图层",
+   "pass": true,
+   "info": "Frame 11"
+  },
+  {
+   "name": "网格改为 8：整页问题 34 → 43（网格类 2 → 11）",
+   "pass": true,
+   "info": "43"
+  },
+  {
+   "name": "生成状态表：画布出现 1 张状态表，5 个橙色虚线缺失格",
+   "pass": true,
+   "info": "{\"t\":1,\"dashed\":5}"
+  },
+  {
+   "name": "生成交互标注：2 张卡、3 个序号点",
+   "pass": true,
+   "info": "{\"cards\":2,\"dots\":3} 生成 2 张标注卡、3 个标注点"
+  },
+  {
+   "name": "生成的状态表和标注不会被插件自己报出（重扫仍是 34 条）",
+   "pass": true,
+   "info": "34"
+  },
+  {
+   "name": "6 个插件文件都能下载，内容与仓库文件逐字节一致",
+   "pass": true,
+   "info": "[[\"manifest.json\",true,521],[\"code.js\",true,18755],[\"code.ts\",true,17747],[\"ui.html\",true,5816],[\"tsconfig.json\",true,363],[\"README.md\",true,837]]"
+  },
+  {
+   "name": "manifest：dynamic-page、networkAccess 为 none、main / ui 指向的文件存在",
+   "pass": true,
+   "info": "{\"allowedDomains\":[\"none\"],\"reasoning\":\"插件只处理当前文件里的图层，不联网\"}"
+  },
+  {
+   "name": "整个操作过程中没有任何外部网络请求",
+   "pass": true,
+   "info": "https://wulinjun007.github.io"
+  },
+  {
+   "name": "三分支：每个分支按钮点亮各自的连线与节点",
+   "pass": true,
+   "info": "[{\"b\":\"n\",\"sel\":\"true\",\"on\":5,\"nd\":6},{\"b\":\"t\",\"sel\":\"true\",\"on\":7,\"nd\":8},{\"b\":\"r\",\"sel\":\"true\",\"on\":6,\"nd\":7}]"
+  },
+  {
+   "name": "页面图片全部加载、都有 alt",
+   "pass": true,
+   "info": "{\"n\":24,\"bad\":[],\"noAlt\":0}"
+  },
+  {
+   "name": "页面与插件面板无脚本错误",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "画布问题标记：橙色方块数 = 不重复且可见的问题图层数，隐藏图层不画",
+   "pass": true,
+   "info": "{\"marks\":19,\"vis\":19,\"all\":22,\"hidden\":1}"
+  },
+  {
+   "name": "插件面板 axe：无 critical / serious，问题项有按钮角色，改名表有表头；反向对照会报",
+   "pass": true,
+   "info": "{\"c\":{\"critical\":0,\"serious\":0,\"moderate\":0,\"minor\":0},\"ids\":[],\"neg\":1,\"roles\":34,\"th\":3}"
+  },
+  {
+   "name": "axe 无 critical / serious 违规（主页面）",
+   "pass": true,
+   "info": "{\"c\":{\"critical\":0,\"serious\":0,\"moderate\":0,\"minor\":0},\"ids\":[]}"
+  },
+  {
+   "name": "axe 反向对照：插入一个没有名字的按钮会被报出",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "手机 390 px：无横向溢出，插件面板宽度 ≥ 300 px",
+   "pass": true,
+   "info": "{\"sw\":390,\"bad\":[],\"frame\":314}"
+  }
+ ],
+ "axeIds": []
+}

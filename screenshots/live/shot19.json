@@ -1,0 +1,78 @@
+{
+ "at": "2026-12-17T01:24:57.451Z",
+ "base": "https://wulinjun007.github.io/sidebiz-19-figma-handoff-plugin/",
+ "total": 14,
+ "passed": 14,
+ "checks": [
+  {
+   "name": "无脚本错误",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "无 4xx/5xx 资源",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "全部图片加载（3 张 AI 图、20 张仓库图、1 张证据图）",
+   "pass": true,
+   "info": "24 张；[]"
+  },
+  {
+   "name": "AI 图都标注「AI 生成」",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "#verify 只有一处且在最后",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "目录锚点都存在",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "20 张仓库图",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "页面上 5 轮迭代",
+   "pass": true,
+   "info": "5"
+  },
+  {
+   "name": "套话扫描（迭代记录除外）",
+   "pass": true,
+   "info": "[]"
+  },
+  {
+   "name": "价格标「假设」、阈值标「建议值」、推断标「推断」",
+   "pass": true,
+   "info": "4"
+  },
+  {
+   "name": "真实导入 Figma 标为受限",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "写明与方向 04/07/08/18 的关系",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "写明不收集数据、不复制代码、不冒充官方",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "手机无横向溢出",
+   "pass": true,
+   "info": "390"
+  }
+ ]
+}
